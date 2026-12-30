@@ -22,4 +22,4 @@ The lists are **not BRAC University session records**. To nominate a paper for t
 
 **Total entries:** 373. Entries are drawn from 13 historical candidate lists; some source proposals group multiple readings together and may appear as a single combined topic.
 
-[Return to the main schedule](../README.md#seed-reading-list--fall-2026).
+[Return to the main schedule](../README.md#reading-list).

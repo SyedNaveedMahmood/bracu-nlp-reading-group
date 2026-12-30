@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BRACU NLP Reading Group</title>
+<meta name="description" content="A reading group on large language models at BRAC University. See this week's paper, register, and vote for the next one.">
+<meta name="theme-color" content="#f2542d">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23f2542d'/%3E%3Cpath d='M5 5h6v6H5zM5 13h6v6H5zM13 13h6v6h-6zM5 21h6v6H5zM13 21h6v6h-6zM21 21h6v6h-6z' fill='%231d0a04'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wdth,wght@75..100,400..700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="hero">
+  <nav aria-label="Main">
+    <strong>BRACU NLP Reading Group</strong>
+    <div><a href="#vote">Vote</a><a href="#join">Register</a><a href="#past">Past papers</a></div>
+  </nav>
+  <div class="hero-body">
+    <div class="session">
+      <p class="when" id="when"></p>
+      <h1 id="title">BRACU NLP Reading Group</h1>
+      <p id="where"></p>
+      <div class="actions">
+        <a class="button" href="#join" id="hero-join">Register</a>
+        <a class="button outline" id="paper-link" hidden>Read the paper</a>
+      </div>
+    </div>
+    <div class="mask">
+      <div class="stairs" id="stairs"></div>
+      <p id="sees" role="status"></p>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section id="vote" class="band">
+    <div class="split">
+      <div>
+        <h2>Where should our attention go next?</h2>
+        <p>You have three votes. Spread them out, or put all three on one paper.</p>
+      </div>
+      <p class="left" id="left" role="status"></p>
+    </div>
+    <p class="notice" id="vote-note" role="status"></p>
+    <div id="papers"></div>
+    <form id="suggest" class="fields" novalidate>
+      <div class="field"><label for="s-title">Paper title</label><input id="s-title" type="text" maxlength="250" autocomplete="off"></div>
+      <div class="field"><label for="s-url">Link</label><input id="s-url" type="url" maxlength="500" placeholder="https://arxiv.org/abs/…" autocomplete="off"></div>
+      <button class="button" type="submit">Suggest paper</button>
+      <p class="notice" id="suggest-note" role="status"></p>
+    </form>
+  </section>
+
+  <section id="join" class="band columns tint">
+    <div>
+      <h2>Register once, come any week</h2>
+      <p>Students, faculty and researchers at any level. Registering lets you vote and suggest papers.</p>
+      <p class="small">Your name and email go into the organisers' Google Sheet and are never shown on this site.</p>
+    </div>
+    <div>
+      <form id="register" novalidate>
+        <div class="fields">
+          <div class="field"><label for="r-name">Name</label><input id="r-name" type="text" maxlength="80" autocomplete="name"></div>
+          <div class="field"><label for="r-email">Email</label><input id="r-email" type="email" maxlength="200" autocomplete="email"></div>
+        </div>
+        <label class="check" for="r-present"><input id="r-present" type="checkbox">I'd like to present a paper sometime</label>
+        <button class="button" type="submit">Email me a code</button>
+        <p class="small">Already registered? Use the same form to sign in on this device.</p>
+      </form>
+      <form id="confirm" novalidate hidden>
+        <div class="field"><label for="c-code" id="code-label">Code</label><input id="c-code" type="text" inputmode="numeric" maxlength="6" autocomplete="one-time-code"></div>
+        <div class="actions"><button class="button" type="submit">Confirm</button><button class="button outline" type="button" id="back">Change details</button></div>
+      </form>
+      <div id="member" hidden>
+        <p class="hello" id="hello"></p>
+        <div class="actions"><a class="button" href="#vote">Vote for the next paper</a><button class="button outline" type="button" id="sign-out">Sign out</button></div>
+      </div>
+      <p class="notice" id="join-note" role="status"></p>
+    </div>
+  </section>
+
+  <section id="past" class="band columns">
+    <h2>Past papers</h2>
+    <div id="past-list"></div>
+  </section>
+</main>
+
+<footer><span>BRAC University NLP Reading Group</span><a href="https://github.com/SyedNaveedMahmood/bracu-nlp-reading-group">GitHub repository</a></footer>
+<noscript><p class="band">This site needs JavaScript to show the session, voting and registration.</p></noscript>
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

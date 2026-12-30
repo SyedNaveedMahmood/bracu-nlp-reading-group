@@ -3,12 +3,12 @@
 We welcome paper suggestions, factual corrections, critical reading notes, session slides, and improvements to organization.
 
 ## Propose a paper
-1. Search the [current reading list](README.md#seed-reading-list--fall-2026) and [candidate library](papers/README.md) for duplicates.
+1. Search the [current reading list](README.md#reading-list) and [candidate library](papers/README.md) for duplicates.
 2. Open a [paper suggestion issue](https://github.com/SyedNaveedMahmood/bracu-nlp-reading-group/issues/new/choose). Include the paper title, link to an authorized copy, and a short reason to discuss it.
 3. Add your name as a prospective presenter **only if you personally volunteer**. Otherwise leave it as `TBA`.
 
 ## Update the schedule
-Edit the table in `README.md`. Preserve the verified paper title and URL unless correcting an error. Fill the presenter, date, or slides column only when confirmed by organizers. Do not represent the imported CLU Lab schedule as past BRAC sessions.
+Edit the table in `README.md`. Preserve the verified paper title and URL unless correcting an error. Fill the presenter, date, or slides column only when confirmed by organizers.
 
 ## Share a presentation
 1. Create a directory named `presentations/YYYY-MM-DD-short-title/` once a real date has been confirmed.

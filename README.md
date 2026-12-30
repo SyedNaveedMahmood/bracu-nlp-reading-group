@@ -4,9 +4,9 @@
 
 An open, community-organized reading group for BRAC University students, researchers, and faculty, as well as other interested participants. The aim is to understand influential and recent papers, question their assumptions and evidence, and identify opportunities for future research.
 
-> **Group setup:** Meeting day, time, venue, online link, and organizers are **to be announced**. This repository is a starting point, not a record of meetings already held.
+> **Next session:** Sunday, 3 January 2027. Nafisa presents [From Word to World: Can Large Language Models be Implicit Text-based World Models?](https://aclanthology.org/2026.acl-long.366.pdf) Please read the paper, and a bit on world models in general. Time and venue are to be announced.
 
-**Quick links:** [Reading list](#seed-reading-list--fall-2026) · [Candidate paper library](papers/README.md) · [How to participate](#how-to-participate) · [Presentation guide](docs/PRESENTATION_GUIDE.md) · [Contributing](CONTRIBUTING.md) · [Reference archive](archive/REFERENCE_SCHEDULES.md)
+**Quick links:** [Reading list](#reading-list) · [Candidate paper library](papers/README.md) · [How to participate](#how-to-participate) · [Presentation guide](docs/PRESENTATION_GUIDE.md) · [Contributing](CONTRIBUTING.md) · [Reference archive](archive/REFERENCE_SCHEDULES.md)
 
 ## About the group
 
@@ -26,32 +26,21 @@ A suggested session structure is **20–30 minutes of presentation and 20–30 m
 | Item | Details |
 | --- | --- |
 | Group | BRAC University NLP Reading Group |
-| Meeting day and time | **TBA** (Bangladesh Standard Time, UTC+06:00) |
+| Next meeting | Sunday, 3 January 2027, time **TBA** (Bangladesh Standard Time, UTC+06:00) |
 | Venue / online meeting | **TBA** |
 | Coordinator(s) | **TBA** |
 | Participation | Interested students, faculty, and researchers |
 | Announcements | Repository [Discussions](https://github.com/SyedNaveedMahmood/bracu-nlp-reading-group/discussions) (if enabled) or [Issues](https://github.com/SyedNaveedMahmood/bracu-nlp-reading-group/issues) |
 
-## Seed reading list — Fall 2026
+## Reading list
 
-The papers below retain the **same 12 paper titles, in the same order**, as the [CLU Lab Fall 2026 reading schedule](https://github.com/clulab/nlp-reading-group/wiki/Fall-2026-Reading-Schedule). This is an **imported starting list for BRAC University**, *not* a claim that these sessions have already taken place at BRAC. Presenter names, meeting dates, and slides are intentionally left editable.
+| Date | Paper | Presenter | Slides / notes |
+| --- | --- | --- | --- |
+| 3 January 2027 | [From Word to World: Can Large Language Models be Implicit Text-based World Models?](https://aclanthology.org/2026.acl-long.366.pdf) | Nafisa | — |
 
-| Week | Paper | Presenter | Date | Slides / notes |
-| :--: | --- | --- | --- | --- |
-| 1 | [MatrAIx: Simulating the World with 8.3 Billion Persona Agents](https://arxiv.org/abs/2608.04205) | **TBA** | TBA | — |
-| 2 | [Inverse Scaling in Test-Time Compute](https://arxiv.org/abs/2507.14417) | **TBA** | TBA | — |
-| 3 | [Dynamic Early Exit in Reasoning Models](https://arxiv.org/abs/2504.15895) | **TBA** | TBA | — |
-| 4 | [Context-level Language Modeling by Learning Predictive Context Embeddings](https://proceedings.mlr.press/v306/dai26g.html) | **TBA** | TBA | — |
-| 5 | [Discovering Lexical Gaps Using Embeddings from Multilingual LLMs](https://aclanthology.org/2026.conll-main.39/) | **TBA** | TBA | — |
-| 6 | [Paraphrase Types Elicit Prompt Engineering Capabilities](https://aclanthology.org/2024.emnlp-main.617/) | **TBA** | TBA | — |
-| 7 | [Characterizing the Expressivity of Local Attention in Transformers](https://aclanthology.org/2026.acl-long.1739/) | **TBA** | TBA | — |
-| 8 | [Is Chain-of-Thought Really Not Explainability? Chain-of-Thought Can Be Faithful without Hint Verbalization](https://aclanthology.org/2026.acl-long.2217/) | **TBA** | TBA | — |
-| 9 | [Accommodation and Epistemic Vigilance: A Pragmatic Account of Why LLMs Fail to Challenge Harmful Beliefs](https://aclanthology.org/2026.acl-long.736/) | **TBA** | TBA | — |
-| 10 | [Decoupling the Effect of Chain-of-Thought Reasoning: A Human Label Variation Perspective](https://aclanthology.org/2026.findings-acl.1103/) | **TBA** | TBA | — |
-| 11 | [Revisiting Non-Verbatim Memorization in Large Language Models: The Role of Entity Surface Forms](https://arxiv.org/abs/2604.21882) | **TBA** | TBA | — |
-| 12 | [On the Reasoning Capacity of AI Models and How to Quantify It](https://arxiv.org/abs/2501.13833) | **TBA** | TBA | — |
+## Website
 
-You can edit the `Presenter`, `Date`, and `Slides / notes` columns directly in this README as the group takes shape.
+The [`docs/`](docs) folder holds the group's website, where members register, suggest papers and vote for the next one. A Google Sheet is its database. See the [setup guide](apps-script/SETUP.md) to connect and run it.
 
 ## How to participate
 
@@ -74,7 +63,7 @@ Corrections to links, new papers, reading notes, and schedule updates are welcom
 
 ## Acknowledgment and provenance
 
-The seed paper schedule and candidate bibliography are adapted from [CLU Lab's NLP Reading Group](https://github.com/clulab/nlp-reading-group) at the University of Arizona. We acknowledge the original contributors and link back to source pages. This BRAC University–focused initiative is separate from CLU Lab and does not imply CLU Lab endorsement. The repository does not assert official university sponsorship.
+The candidate bibliography is adapted from [CLU Lab's NLP Reading Group](https://github.com/clulab/nlp-reading-group) at the University of Arizona. We acknowledge the original contributors and link back to source pages. This BRAC University–focused initiative is separate from CLU Lab and does not imply CLU Lab endorsement. The repository does not assert official university sponsorship.
 
 ---
 *If you would like to help organize the group, open a GitHub issue.*

@@ -2,7 +2,7 @@
 
 These are **historical CLU Lab / University of Arizona reading schedules**, linked for paper discovery and research inspiration. They are **not records of BRAC University NLP Reading Group events**.
 
-- [Fall 2026 (source of the BRAC seed paper list)](https://github.com/clulab/nlp-reading-group/wiki/Fall-2026-Reading-Schedule)
+- [Fall 2026](https://github.com/clulab/nlp-reading-group/wiki/Fall-2026-Reading-Schedule)
 - [Spring 2026](https://github.com/clulab/nlp-reading-group/wiki/Spring-2026-Reading-Schedule)
 - [Fall 2025](https://github.com/clulab/nlp-reading-group/wiki/Fall-2025-Reading-Schedule)
 - [Spring 2025](https://github.com/clulab/nlp-reading-group/wiki/Spring-2025-Reading-Schedule)
